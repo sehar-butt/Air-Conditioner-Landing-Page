@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account</title>
+    <link rel="stylesheet" href="style3.css">
+    <!-- Bootstrap CSS for navbar -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow sticky-top">
+    <div class="container">
+        <a class="navbar-brand logo" href="#">
+            <img src="Loggo.png" class="logo-img" alt="Logo">
+            Air Conditioner Deflector
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Categories</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index3.html">My Account</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- LOGIN FORM -->
+<div class="login-container">
+    <h1>My Account</h1>
+    <form id="loginForm">
+        <label for="username">Username or email address <span class="required">*</span></label>
+        <input type="text" id="username" name="username" placeholder="Enter username or email" required>
+
+        <label for="password">Password <span class="required">*</span></label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+        <div class="remember-me">
+            <input type="checkbox" id="remember" name="remember">
+            <label for="remember">Remember me</label>
+        </div>
+
+        <button type="submit" class="btn-login">Log in</button>
+
+        <p class="forgot-password"><a href="#">Lost your password?</a></p>
+    </form>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        const username = document.getElementById('username').value.trim();
+        const password = document.getElementById('password').value.trim();
+
+        if(username === "" || password === "") {
+            alert("Please fill in all required fields!");
+        } else {
+            alert("Login successful for: " + username);
+            this.reset();
+        }
+    });
+</script>
+
+</body>
+</html>

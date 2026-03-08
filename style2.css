@@ -1,0 +1,68 @@
+body{
+
+font-family:Arial;
+background:#f5f5f5;
+
+}
+.nav-link:hover{
+color:#0d6efd;
+}
+.logo-img{
+width:40px;
+margin-right:10px;
+}
+
+/* HERO */
+
+.hero{
+
+padding:100px 20px;
+background:linear-gradient(120deg,#00bfff,#007bff);
+color:white;
+
+}
+
+.buy-btn{
+
+padding:12px 40px;
+font-size:18px;
+
+}
+
+
+/* CHECKOUT */
+
+.checkout-section{
+
+padding:80px 20px;
+
+}
+
+
+.order-box{
+
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+.payment{
+
+margin-top:20px;
+
+}
+
+.privacy{
+
+font-size:13px;
+color:gray;
+
+}
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
